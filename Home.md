@@ -1,1 +1,7 @@
-Welcome to the Breakout wiki!
+ 
+
+
+╭⌒╮ ╭⌒　.　Welcome⌒╮
+. ╱◥██◣ ╭╭ ⌒ ⌒ ⌒.⌒
+.︱田︱田田 to the Breakout wiki!！
+╬╬╬╬╬╬╬╬╬╬╬╬╬╬╬
